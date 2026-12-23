@@ -1,0 +1,50 @@
+# Build outputs & compiled firmware binaries
+build/
+dist/
+debug/
+*.hex
+*.elf
+*.cof
+*.p1
+*.d
+*.o
+*.obj
+*.cmf
+*.hxl
+*.mum
+*.sdb
+*.sym
+*.as
+*.s
+*.lst
+*.rlf
+*.map
+*.pre
+*.bin
+startup.*
+
+# MPLAB X IDE user-specific & auto-generated local files
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Makefile-genesis.properties
+nbproject/Package-*.bash
+*.X.production.*
+*.X.debug.*
+
+# Python bytecode, virtual environments & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Exported runtime logs
+*.csv
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

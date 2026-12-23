@@ -1,0 +1,3 @@
+# Optional for direct USB-to-UART PIC18F4580 hardware communication.
+# Offline Simulation Mode and automated tests run using the Python standard library only.
+pyserial>=3.5
